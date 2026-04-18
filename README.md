@@ -1,21 +1,78 @@
-# Sales AI System
+# 🧠 Sales AI System (Friedman Methodology)
 
-Sistema inteligente de indicadores de ventas basado en metodología Friedman + IA.
+Sistema inteligente de análisis de ventas con Inteligencia Artificial basado en la metodología Friedman.
 
-## Funcionalidades
-- Registro de ventas
-- Cálculo de KPIs
-- Resumen ejecutivo
-- Análisis automático con IA
-- Predicción simple de ventas
+## 🚀 Descripción
 
-## Stack
+Este proyecto transforma datos de ventas en **insights accionables**, combinando análisis de KPIs con modelos de inteligencia artificial.
+
+El sistema no solo muestra indicadores, sino que:
+- Detecta patrones de desempeño
+- Genera recomendaciones automáticas
+- Predice tendencias de ventas
+
+---
+
+## ⚙️ Tecnologías
+
 - Python
 - FastAPI
 - MySQL
 - SQLAlchemy
-- OpenAI API
+- Pandas / NumPy
 - Scikit-learn
+- OpenAI API
+
+---
+
+## 📊 Funcionalidades
+
+### 📌 Gestión de ventas
+- Registro de ventas por vendedor y sucursal
+- Cálculo automático de KPIs:
+  - Revenue
+  - Tickets
+  - Average Ticket
+  - Conversion Rate
+  - Items per Ticket
+
+### 🤖 Análisis con IA
+- Generación automática de:
+  - Resumen ejecutivo
+  - Fortalezas
+  - Riesgos
+  - Acciones recomendadas
+
+### 📈 Predicción
+- Modelo de regresión para estimar ventas futuras
+- Evaluación de estabilidad del comportamiento
+
+---
+
+## 🔌 Endpoints principales
+
+### Crear venta
+POST /sales/
+
+### Obtener resumen
+GET /sales/summary
+
+### Análisis con IA
+POST /ai/analysis
+
+### Predicción
+POST /ai/prediction
+
+---
+
+## 🛠️ Instalación
+
+```bash
+git clone https://github.com/TU-USUARIO/sales-ai-system.git
+cd sales-ai-system
+pip install -r requirements.txt
+cp .env.example .env
+uvicorn app.main:app --reload
 
 ## Ejecutar
 ```bash
